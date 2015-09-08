@@ -1,4 +1,4 @@
-Assmeble Wiki. More content to come.
+Assemble Wiki. More content to come.
 
 # assemble-chat-server
 Assemble is a GPLv3, database-less, full featured html chat system meant to be quick to set up and easy to host. It supports auto-expiration of messages, autoparses links, images, videos and more.
