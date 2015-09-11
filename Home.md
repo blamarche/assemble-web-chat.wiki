@@ -25,19 +25,19 @@ Assemble is a GPLv3, database-less, full featured html chat system meant to be q
 * Smilies
 * Auto-embed video links
 * Avatar generator
+* Update page title when new messages and not focused. When focused, reset back
+* Confirm leave room dialog / hide room
+* Thumbs up / down smiley
 
 ## Yet To Be Implemented
 * Option to hide images by default.
 * Per-image expand/collapse buttons
 * Direct messages to offline users
-* Thumbs up / down smiley
 * Validation / error proofing
-* Update page title when new messages and not focused. When focused, reset back
 * Client-side addition of custom "emoticons/stickers"
 * User token 'sharing' to other user-owned devices once signed in
 * Moderation process (ie /kick for the creator)
 * "@user" highlights in messages
-* Confirm leave room dialog
 
 ## Other Features to Consider
 * Optional token pass-phrase set on sign-up
