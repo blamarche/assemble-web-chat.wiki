@@ -28,10 +28,10 @@ Assemble is a GPLv3, database-less, full featured html chat system meant to be q
 * Update page title when new messages and not focused. When focused, reset back
 * Confirm leave room dialog / hide room
 * Thumbs up / down smiley
+* Per-image expand/collapse buttons
+* Option to hide images by default.
 
 ## Yet To Be Implemented
-* Option to hide images by default.
-* Per-image expand/collapse buttons
 * Direct messages to offline users
 * Validation / error proofing
 * Client-side addition of custom "emoticons/stickers"
