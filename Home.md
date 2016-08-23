@@ -10,6 +10,7 @@ Assemble is a GPLv3, database-less, full featured html chat system meant to be q
 * Ban/unban system
 * In-memory only storage system for chat rooms, history, etc
 * Manual message deletion
+* Client-side addition of custom "emoticons/stickers"
 * User-configurable per-message expiration time
 * Create/Join Chat Rooms
 * Phone friendly, Tablet friendly UI
@@ -34,8 +35,6 @@ Assemble is a GPLv3, database-less, full featured html chat system meant to be q
 ## Yet To Be Implemented
 * Direct messages to offline users
 * Validation / error proofing
-* Client-side addition of custom "emoticons/stickers"
-* User token 'sharing' to other user-owned devices once signed in
 * Moderation process (ie /kick for the creator)
 * "@user" highlights in messages
 
