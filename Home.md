@@ -33,12 +33,14 @@ Assemble is a GPLv3, database-less, full featured html chat system meant to be q
 * Option to hide images by default.
 
 ## Yet To Be Implemented
+* Use Gorilla sockets instead of socketio
 * Direct messages to offline users
 * Validation / error proofing
 * Moderation process (ie /kick for the creator)
 * "@user" highlights in messages
 
 ## Other Features to Consider
+* Change UI to Reactjs + OnsenUI
 * Optional token pass-phrase set on sign-up
 * VOIP
 * In-memory encryption of messages
